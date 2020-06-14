@@ -1,6 +1,6 @@
 Welcome to the eeg_lab wiki!
 
-For LINUX installation 
+For LINUX installation (ubuntu)
 
 https://help.ubuntu.com/community/MATLAB
 
